@@ -1,0 +1,725 @@
+{
+  "creator": "@PaxSenix",
+  "ok": true,
+  "message": "I hope you love my work!",
+  "type": "Line",
+  "content": [
+    {
+      "text": [
+        {
+          "text": "Khairiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 31146,
+      "endtime": 33494
+    },
+    {
+      "text": [
+        {
+          "text": "Kabhi toh kaifiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 33848,
+      "endtime": 37351
+    },
+    {
+      "text": [
+        {
+          "text": "Tumhaare bin deewane ka",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 37658,
+      "endtime": 41300
+    },
+    {
+      "text": [
+        {
+          "text": "Kya haal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 41748,
+      "endtime": 44424
+    },
+    {
+      "text": [
+        {
+          "text": "Dil mera dekho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 46504,
+      "endtime": 48914
+    },
+    {
+      "text": [
+        {
+          "text": "Na meri haisiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 49152,
+      "endtime": 52809
+    },
+    {
+      "text": [
+        {
+          "text": "Tere bin ek din jaise",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 53023,
+      "endtime": 56739
+    },
+    {
+      "text": [
+        {
+          "text": "Sau saal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 57041,
+      "endtime": 59632
+    },
+    {
+      "text": [
+        {
+          "text": "Anjaam hai tay mera",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 60862,
+      "endtime": 64387
+    },
+    {
+      "text": [
+        {
+          "text": "Hona tumhe hai mera",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 64807,
+      "endtime": 68419
+    },
+    {
+      "text": [
+        {
+          "text": "Jitni bhi ho dooriya filhaal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 68579,
+      "endtime": 75825
+    },
+    {
+      "text": [
+        {
+          "text": "Ye dooriya filhaal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 77248,
+      "endtime": 83118
+    },
+    {
+      "text": [
+        {
+          "text": "Oo Khairiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 83636,
+      "endtime": 87419
+    },
+    {
+      "text": [
+        {
+          "text": "Kabhi to kaifiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 87480,
+      "endtime": 91287
+    },
+    {
+      "text": [
+        {
+          "text": "Tumhaare bin deewane ka",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 91339,
+      "endtime": 95047
+    },
+    {
+      "text": [
+        {
+          "text": "Kya haal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 95477,
+      "endtime": 98315
+    },
+    {
+      "text": [
+        {
+          "text": "Dil mera dekho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 100253,
+      "endtime": 102917
+    },
+    {
+      "text": [
+        {
+          "text": "Na meri haisiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 102926,
+      "endtime": 106725
+    },
+    {
+      "text": [
+        {
+          "text": "Tere bin ek din jaise",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 106820,
+      "endtime": 110501
+    },
+    {
+      "text": [
+        {
+          "text": "Sau saal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 110763,
+      "endtime": 113893
+    },
+    {
+      "text": [
+        {
+          "text": "Tumhaari tasveer ke sahaare",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 137524,
+      "endtime": 141541
+    },
+    {
+      "text": [
+        {
+          "text": "Mausam kai guzaare",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 142036,
+      "endtime": 145389
+    },
+    {
+      "text": [
+        {
+          "text": "Mausami na samjho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 145656,
+      "endtime": 149616
+    },
+    {
+      "text": [
+        {
+          "text": "Par ishq ko humaare",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 149829,
+      "endtime": 153135
+    },
+    {
+      "text": [
+        {
+          "text": "Nazaron ke saamne main",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 153629,
+      "endtime": 156938
+    },
+    {
+      "text": [
+        {
+          "text": "Aata nahi tumhaare",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 157466,
+      "endtime": 160554
+    },
+    {
+      "text": [
+        {
+          "text": "Magar rehte ho har pal",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 160564,
+      "endtime": 165033
+    },
+    {
+      "text": [
+        {
+          "text": "Manzar mein tum humaare",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 165043,
+      "endtime": 168394
+    },
+    {
+      "text": [
+        {
+          "text": "Gar ishq se hai mila",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 168404,
+      "endtime": 172069
+    },
+    {
+      "text": [
+        {
+          "text": "Phir dard se kya gila",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 172323,
+      "endtime": 175940
+    },
+    {
+      "text": [
+        {
+          "text": "Iss dard mein zindagi khush haal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 176148,
+      "endtime": 183246
+    },
+    {
+      "text": [
+        {
+          "text": "Ye dooriya filhaal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 184853,
+      "endtime": 190759
+    },
+    {
+      "text": [
+        {
+          "text": "Oo  Khairiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 191411,
+      "endtime": 194829
+    },
+    {
+      "text": [
+        {
+          "text": "Kabhi to kaifiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 195177,
+      "endtime": 198759
+    },
+    {
+      "text": [
+        {
+          "text": "Tumhaare bin deewane ka",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 198937,
+      "endtime": 202590
+    },
+    {
+      "text": [
+        {
+          "text": "Kya haal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 202869,
+      "endtime": 206185
+    },
+    {
+      "text": [
+        {
+          "text": "Dil mera dekho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 207737,
+      "endtime": 210397
+    },
+    {
+      "text": [
+        {
+          "text": "Na meri haisiyat puchho",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 210407,
+      "endtime": 214058
+    },
+    {
+      "text": [
+        {
+          "text": "Tere bin ek din jaise",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 214317,
+      "endtime": 217953
+    },
+    {
+      "text": [
+        {
+          "text": "Sau saal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 218290,
+      "endtime": 221397
+    },
+    {
+      "text": [
+        {
+          "text": "Anjaam hai tay mera",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 222216,
+      "endtime": 225889
+    },
+    {
+      "text": [
+        {
+          "text": "Hona tumhe hai mera",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 226031,
+      "endtime": 229697
+    },
+    {
+      "text": [
+        {
+          "text": "Jitni bhi ho dooriya filhaal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 229910,
+      "endtime": 237412
+    },
+    {
+      "text": [
+        {
+          "text": "Ye dooriya filhaal hai",
+          "part": false,
+          "timestamp": null,
+          "endtime": null
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false,
+      "timestamp": 238546,
+      "endtime": 245268
+    }
+  ],
+  "ttml_content": "<?xml version=\"1.0\"?>\n<tt xmlns=\"http://www.w3.org/ns/ttml\" xmlns:itunes=\"http://music.apple.com/lyric-ttml-internal\" itunes:timing=\"Line\" xml:lang=\"hi\">\n  <head>\n    <metadata>\n      <iTunesMetadata xmlns=\"http://music.apple.com/lyric-ttml-internal\" leadingSilence=\"0.080\">\n        <translations/>\n        <songwriters>\n          <songwriter>Amitabh Bhattacharya</songwriter>\n          <songwriter>Pritam</songwriter>\n        </songwriters>\n      </iTunesMetadata>\n    </metadata>\n  </head>\n  <body dur=\"4:05.188\">\n    <div begin=\"31.146\" end=\"44.424\" itunes:songPart=\"Verse\">\n      <p begin=\"31.146\" end=\"33.494\" itunes:key=\"L13049\">Khairiyat puchho</p>\n      <p begin=\"33.848\" end=\"37.351\" itunes:key=\"L13050\">Kabhi toh kaifiyat puchho</p>\n      <p begin=\"37.658\" end=\"41.300\" itunes:key=\"L13051\">Tumhaare bin deewane ka</p>\n      <p begin=\"41.748\" end=\"44.424\" itunes:key=\"L13052\">Kya haal hai</p>\n    </div>\n    <div begin=\"46.504\" end=\"59.632\" itunes:songPart=\"Verse\">\n      <p begin=\"46.504\" end=\"48.914\" itunes:key=\"L13053\">Dil mera dekho</p>\n      <p begin=\"49.152\" end=\"52.809\" itunes:key=\"L13054\">Na meri haisiyat puchho</p>\n      <p begin=\"53.023\" end=\"56.739\" itunes:key=\"L13055\">Tere bin ek din jaise</p>\n      <p begin=\"57.041\" end=\"59.632\" itunes:key=\"L13056\">Sau saal hai</p>\n    </div>\n    <div begin=\"1:00.862\" end=\"1:23.118\" itunes:songPart=\"Verse\">\n      <p begin=\"1:00.862\" end=\"1:04.387\" itunes:key=\"L13057\">Anjaam hai tay mera</p>\n      <p begin=\"1:04.808\" end=\"1:08.419\" itunes:key=\"L13058\">Hona tumhe hai mera</p>\n      <p begin=\"1:08.579\" end=\"1:15.825\" itunes:key=\"L13059\">Jitni bhi ho dooriya filhaal hai</p>\n      <p begin=\"1:17.248\" end=\"1:23.118\" itunes:key=\"L13060\">Ye dooriya filhaal hai</p>\n    </div>\n    <div begin=\"1:23.636\" end=\"1:38.315\" itunes:songPart=\"Verse\">\n      <p begin=\"1:23.636\" end=\"1:27.419\" itunes:key=\"L13061\">Oo Khairiyat puchho</p>\n      <p begin=\"1:27.480\" end=\"1:31.287\" itunes:key=\"L13062\">Kabhi to kaifiyat puchho</p>\n      <p begin=\"1:31.339\" end=\"1:35.047\" itunes:key=\"L13063\">Tumhaare bin deewane ka</p>\n      <p begin=\"1:35.477\" end=\"1:38.315\" itunes:key=\"L13064\">Kya haal hai</p>\n    </div>\n    <div begin=\"1:40.254\" end=\"1:53.893\" itunes:songPart=\"Verse\">\n      <p begin=\"1:40.254\" end=\"1:42.917\" itunes:key=\"L13065\">Dil mera dekho</p>\n      <p begin=\"1:42.927\" end=\"1:46.725\" itunes:key=\"L13066\">Na meri haisiyat puchho</p>\n      <p begin=\"1:46.820\" end=\"1:50.501\" itunes:key=\"L13067\">Tere bin ek din jaise</p>\n      <p begin=\"1:50.763\" end=\"1:53.893\" itunes:key=\"L13068\">Sau saal hai</p>\n    </div>\n    <div begin=\"2:17.524\" end=\"2:33.135\" itunes:songPart=\"Verse\">\n      <p begin=\"2:17.524\" end=\"2:21.541\" itunes:key=\"L13069\">Tumhaari tasveer ke sahaare</p>\n      <p begin=\"2:22.036\" end=\"2:25.389\" itunes:key=\"L13070\">Mausam kai guzaare</p>\n      <p begin=\"2:25.656\" end=\"2:29.616\" itunes:key=\"L13071\">Mausami na samjho</p>\n      <p begin=\"2:29.829\" end=\"2:33.135\" itunes:key=\"L13072\">Par ishq ko humaare</p>\n    </div>\n    <div begin=\"2:33.629\" end=\"2:48.394\" itunes:songPart=\"Verse\">\n      <p begin=\"2:33.629\" end=\"2:36.938\" itunes:key=\"L13073\">Nazaron ke saamne main</p>\n      <p begin=\"2:37.466\" end=\"2:40.554\" itunes:key=\"L13074\">Aata nahi tumhaare</p>\n      <p begin=\"2:40.564\" end=\"2:45.033\" itunes:key=\"L13075\">Magar rehte ho har pal</p>\n      <p begin=\"2:45.043\" end=\"2:48.394\" itunes:key=\"L13076\">Manzar mein tum humaare</p>\n    </div>\n    <div begin=\"2:48.404\" end=\"3:10.759\" itunes:songPart=\"Verse\">\n      <p begin=\"2:48.404\" end=\"2:52.069\" itunes:key=\"L13077\">Gar ishq se hai mila</p>\n      <p begin=\"2:52.323\" end=\"2:55.940\" itunes:key=\"L13078\">Phir dard se kya gila</p>\n      <p begin=\"2:56.148\" end=\"3:03.246\" itunes:key=\"L13079\">Iss dard mein zindagi khush haal hai</p>\n      <p begin=\"3:04.853\" end=\"3:10.759\" itunes:key=\"L13080\">Ye dooriya filhaal hai</p>\n    </div>\n    <div begin=\"3:11.411\" end=\"3:26.185\" itunes:songPart=\"Verse\">\n      <p begin=\"3:11.411\" end=\"3:14.829\" itunes:key=\"L13081\">Oo  Khairiyat puchho</p>\n      <p begin=\"3:15.177\" end=\"3:18.759\" itunes:key=\"L13082\">Kabhi to kaifiyat puchho</p>\n      <p begin=\"3:18.937\" end=\"3:22.590\" itunes:key=\"L13083\">Tumhaare bin deewane ka</p>\n      <p begin=\"3:22.869\" end=\"3:26.185\" itunes:key=\"L13084\">Kya haal hai</p>\n    </div>\n    <div begin=\"3:27.737\" end=\"3:41.397\" itunes:songPart=\"Verse\">\n      <p begin=\"3:27.737\" end=\"3:30.397\" itunes:key=\"L13085\">Dil mera dekho</p>\n      <p begin=\"3:30.407\" end=\"3:34.058\" itunes:key=\"L13086\">Na meri haisiyat puchho</p>\n      <p begin=\"3:34.318\" end=\"3:37.953\" itunes:key=\"L13087\">Tere bin ek din jaise</p>\n      <p begin=\"3:38.290\" end=\"3:41.397\" itunes:key=\"L13088\">Sau saal hai</p>\n    </div>\n    <div begin=\"3:42.217\" end=\"4:05.268\" itunes:songPart=\"Verse\">\n      <p begin=\"3:42.217\" end=\"3:45.889\" itunes:key=\"L13089\">Anjaam hai tay mera</p>\n      <p begin=\"3:46.031\" end=\"3:49.697\" itunes:key=\"L13090\">Hona tumhe hai mera</p>\n      <p begin=\"3:49.910\" end=\"3:57.412\" itunes:key=\"L13091\">Jitni bhi ho dooriya filhaal hai</p>\n      <p begin=\"3:58.546\" end=\"4:05.268\" itunes:key=\"L13092\">Ye dooriya filhaal hai</p>\n    </div>\n  </body>\n</tt>\n",
+  "source": "api",
+  "track": {
+    "albumName": "Chhichhore (Original Motion Picture Soundtrack)",
+    "artistName": "Pritam & Arijit Singh",
+    "artwork": {
+      "bgColor": "83817f",
+      "hasP3": false,
+      "height": 3000,
+      "textColor1": "040203",
+      "textColor2": "040201",
+      "textColor3": "1d1b1b",
+      "textColor4": "1e1b1a",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/5a/14/da5a1435-fc2a-5ab9-667f-a9bf2daa46f4/8902894360937_cover.jpg/{w}x{h}bb.jpg",
+      "width": 3000
+    },
+    "audioLocale": "hi",
+    "audioTraits": [
+      "lossless",
+      "lossy-stereo"
+    ],
+    "composerName": "Pritam",
+    "discNumber": 1,
+    "durationInMillis": 280282,
+    "extendedAssetUrls": {
+      "enhancedHls": "https://aod.itunes.apple.com/itunes-assets/HLSMusic116/v4/33/0e/ba/330eba28-23e4-ce88-27af-0d24a34965f4/P382208358_lossless.m3u8",
+      "lightweight": "https://streamingaudio.itunes.apple.com/itunes-assets/Music113/v4/d9/d0/99/d9d09978-cd1c-5f00-6136-73ba4df1592a/mzaf_11449440385917301787.lw.aac.a.m4p?accessKey=1763621027_1838145758389177394_nQaL2BH8WDbRH6QVVWul6d15wnRJYiizPHSwz86wmnO3FFWhkNxwv5VfCFG4Ftj%2F63KXupBXQ6VHQIQv%2FsYLD%2FTzgxvqTw0jevrVid6yyNmRGFVxK8DxYVDAfnH08mKEFxYISxDEsFvwpcLP40jkIHu3TgvgIH7ueQdOS2%2FYXnkcs5kMCV0DeCosaBA0Sj%2BG",
+      "lightweightPlus": "https://streamingaudio.itunes.apple.com/itunes-assets/Music113/v4/d9/d0/99/d9d09978-cd1c-5f00-6136-73ba4df1592a/mzaf_15583030940573448256.lwhq.aac.a.m4p?accessKey=1763621027_318442615018030033_GluJnSDkFrBwy6vZhvVJaB1YAMuVFJg4iPT8gzavucCbRYrdAkOQSYTrfiIdvCX%2BqBRpwxsXFiqunGeNM0zHnbDY2J2PRwTZ2ZHqX5ZiwklklcZPzHRu9bffv8nbBCuVkXJZa9EawNvGEaE8zR3WqLrGmf7JfB1DLHefkDCvviOJbivJp%2F3S0yD1FPE4zqK2",
+      "plus": "https://streamingaudio.itunes.apple.com/itunes-assets/Music113/v4/d9/d0/99/d9d09978-cd1c-5f00-6136-73ba4df1592a/mzaf_377170248521416338.plus.aac.a.m4p?accessKey=1763621027_4751326065647976348_U7Y8lagYE14UdDbKj3qwKvhm1keE1x8uP69iPmmvCorMYjCesMwNWzQ9xnoNsNYnB9VoTZJ0zy1oZqqgHvVBN7mei0YxUV27rR6w4%2Bqga2WkZjdua6WpVrGFP0M83OUlAZdd8U%2BDvCG0PFp6VFYoKgFRYdH%2BOst3dDL6wOvakZiMnWsS%2FuYLBSUeMRsqC7iw",
+      "superLightweight": "https://streamingaudio.itunes.apple.com/itunes-assets/Music113/v4/d9/d0/99/d9d09978-cd1c-5f00-6136-73ba4df1592a/mzaf_12904891544884222581.slw.aac.a.m4p?accessKey=1763621027_3774636715040445235_eLX9CrfPuzgaA1YV3XBvc9xa24%2FrO%2FGGULa%2Bng0gXm22di70i2x5YL2i6QpfTSlGhilmBrvfuOZ5PPIvSZvxgrK8S9IKYTsfTJhCnw2xvNZrnATEGJ9T9Z94YuhZj3hkTCEG41xIBMNtPW1TAx76kCYYTWUuUr2puqdHYdqnB9mh7NA5ivQd1r3jRDO%2FCU%2Bu"
+    },
+    "genreNames": [
+      "Bollywood",
+      "Music",
+      "Indian",
+      "Soundtrack"
+    ],
+    "hasLyrics": true,
+    "hasTimeSyncedLyrics": true,
+    "isAppleDigitalMaster": false,
+    "isMasteredForItunes": false,
+    "isVocalAttenuationAllowed": false,
+    "isrc": "INS181904666",
+    "name": "Khairiyat (Sad)",
+    "playParams": {
+      "id": "1478499922",
+      "kind": "song"
+    },
+    "previews": [
+      {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/dc/da/1cdcda17-b666-7792-afb5-5ff05e8e7a9a/mzaf_4684457163956391221.plus.aac.ep.m4a"
+      }
+    ],
+    "releaseDate": "2019-08-31",
+    "trackNumber": 5,
+    "url": "https://music.apple.com/us/album/khairiyat-sad/1478499911?i=1478499922"
+  }
+}
